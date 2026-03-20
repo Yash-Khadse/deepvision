@@ -1,0 +1,69 @@
+# ─── OS Files ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+
+# ─── Node.js (Frontend & Backend) ─────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ─── React / Frontend Build ──────────────────────────────────────────
+/frontend/dist/
+/frontend/build/
+/frontend/out/
+
+# ─── Python / ML Service ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+/ml-service/venv/
+/ml-service/.venv/
+/ml-service/env/
+/ml-service/build/
+/ml-service/dist/
+/ml-service/*.egg-info/
+/ml-service/.pytest_cache/
+
+# ─── Large Files & Models ──────────────────────────────────────────────
+# We usually ignore weights unless using Git LFS.
+# If you want to track them, comment out the lines below.
+/ml-service/weights/*.keras
+/ml-service/weights/*.h5
+/ml-service/weights/*.json
+/ml-service/weights_list.txt
+/ml-service/weights_list_2.txt
+/ml-service/base_layers.txt
+/ml-service/layers.txt
+
+# ─── Docker ───────────────────────────────────────────────────────────
+.docker/
+# We keep docker-compose.yml but ignore data volumes if created locally
+mongo_data/
+
+# ─── IDEs ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.antigravity/
+
+# ─── Local Artifacts & Temp ──────────────────────────────────────────
+# Any temp log files I created during debugging
+/ml_service_logs_*.txt
+/docker_ps_all.txt
+/test_load.py
+/gitignore_list.txt
+/frontend_files.txt
+/frontend_js.txt
+/frontend_jsx.txt
+/base_layers.txt
+/weights_list.txt
