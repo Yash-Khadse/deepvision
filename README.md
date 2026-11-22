@@ -1,7 +1,7 @@
 # DeepVision — AI Deepfake Detection System
 
 > CNN + Grad-CAM deepfake detector with MERN stack frontend and Python FastAPI ML service.
-> SIH Problem No. 25159 · MLR Institute of Technology
+> SIH Problem No. 25159 ·
 
 ---
 
